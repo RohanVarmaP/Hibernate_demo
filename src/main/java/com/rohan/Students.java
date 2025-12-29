@@ -1,6 +1,11 @@
 package com.rohan;
 
+import jakarta.persistence.Entity;
+import jakarta.persistence.Id;
+
+@Entity
 public class Students {
+    @Id
     private int student_id;
     private String student_name;
     private String student_class;

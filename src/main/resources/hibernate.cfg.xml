@@ -4,5 +4,7 @@
         <property name="hibernate.connection.url">jdbc:postgresql://localhost:5432/mydb_backend</property>
         <property name="hibernate.connection.username">postgres</property>
         <property name="hibernate.connection.password">Rohan@2003</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
     </session-factory>
 </hibernate-configuration>
