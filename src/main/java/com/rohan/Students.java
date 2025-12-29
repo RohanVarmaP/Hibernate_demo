@@ -1,45 +1,49 @@
 package com.rohan;
 
+import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
 
-@Entity
+@Entity(name = "students_list")
 public class Students {
     @Id
-    private int student_id;
-    private String student_name;
-    private String student_class;
+    @Column(name = "student_id")
+    private int studentId;
+    @Column(name = "student_name")
+    private String studentName;
+    @Column(name = "student_class")
+    private String studentClass;
 
-    public int getStudent_id() {
-        return student_id;
+    public int getStudentId() {
+        return studentId;
     }
 
     @Override
     public String toString() {
         return "Students{" +
-                "student_id=" + student_id +
-                ", student_name='" + student_name + '\'' +
-                ", student_class='" + student_class + '\'' +
+                "studentId=" + studentId +
+                ", studentName='" + studentName + '\'' +
+                ", studentClass='" + studentClass + '\'' +
                 '}';
     }
 
-    public void setStudent_id(int student_id) {
-        this.student_id = student_id;
+    public void setStudentId(int studentId) {
+        this.studentId = studentId;
     }
 
-    public String getStudent_name() {
-        return student_name;
+    public String getStudentName() {
+        return studentName;
     }
 
-    public void setStudent_name(String student_name) {
-        this.student_name = student_name;
+    public void setStudentName(String studentName) {
+        this.studentName = studentName;
     }
 
-    public String getStudent_class() {
-        return student_class;
+    public String getStudentClass() {
+        return studentClass;
     }
 
-    public void setStudent_class(String student_class) {
-        this.student_class = student_class;
+    public void setStudentClass(String studentClass) {
+        this.studentClass = studentClass;
     }
 }

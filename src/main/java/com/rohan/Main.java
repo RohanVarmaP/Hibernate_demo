@@ -11,26 +11,26 @@ public class Main {
     static void main() {
 
         //create and add
-//        Students s1=new Students();
-//        s1.setStudent_id(4);
-//        s1.setStudent_name("ramesh");
-//        s1.setStudent_class("10A");
+        Students s1=new Students();
+        s1.setStudentId(4);
+        s1.setStudentName("ramesh");
+        s1.setStudentClass("10A");
 
 //        using Hibernate to save the object and connect it to db
 //        Configuration config=new Configuration();
 //        config.addAnnotatedClass(com.rohan.Students.class);
 //        config.configure("hibernate.cfg.xml");
-        //all the above in a single line
-//        SessionFactory factory=new Configuration()
-//                .addAnnotatedClass(com.rohan.Students.class)
-//                .configure("hibernate.cfg.xml")
-//                .buildSessionFactory();
-//        Session session=factory.openSession();
-//        Transaction transaction=session.beginTransaction();
-//        session.persist(s1);
-//        transaction.commit();
-//        session.close();
-//        factory.close();
+//        all the above in a single line
+        SessionFactory factory=new Configuration()
+                .addAnnotatedClass(com.rohan.Students.class)
+                .configure("hibernate.cfg.xml")
+                .buildSessionFactory();
+        Session session=factory.openSession();
+        Transaction transaction=session.beginTransaction();
+        session.persist(s1);
+        transaction.commit();
+        session.close();
+        factory.close();
 
 
         //fetch
@@ -44,28 +44,38 @@ public class Main {
 ////        transaction.commit();
 //        session.close();
 //        factory.close();
-//        System.out.println("Roll no: "+s.getStudent_id()+", Name: "+s.getStudent_name()+", Class: "+s.getStudent_class()+".");
+//        System.out.println("Roll no: "+s.getStudentId()+", Name: "+s.getStudentName()+", Class: "+s.getStudentClass()+".");
 
-        //update a row
-        Students s1=new Students();
-        s1.setStudent_id(4);
-        s1.setStudent_name("ramesh");
-        s1.setStudent_class("10A");
+        //update a row if exist not it will create
+//        Students s1=new Students();
+//        s1.setStudent_id(5);
+//        s1.setStudent_name("ram");
+//        s1.setStudent_class("10A");
+//
+////        using Hibernate to save the object and connect it to db
+//        SessionFactory factory=new Configuration()
+//                .addAnnotatedClass(com.rohan.Students.class)
+//                .configure("hibernate.cfg.xml")
+//                .buildSessionFactory();
+//        Session session=factory.openSession();
+//        Transaction transaction=session.beginTransaction();
+//        session.merge(s1);
+//        transaction.commit();
+//        session.close();
+//        factory.close();
 
-        using Hibernate to save the object and connect it to db
-        Configuration config=new Configuration();
-        config.addAnnotatedClass(com.rohan.Students.class);
-        config.configure("hibernate.cfg.xml");
-        all the above in a single line
-        SessionFactory factory=new Configuration()
-                .addAnnotatedClass(com.rohan.Students.class)
-                .configure("hibernate.cfg.xml")
-                .buildSessionFactory();
-        Session session=factory.openSession();
-        Transaction transaction=session.beginTransaction();
-        session.persist(s1);
-        transaction.commit();
-        session.close();
-        factory.close();
+        //remove a row if exist
+//        using Hibernate to save the object and connect it to db
+//        SessionFactory factory=new Configuration()
+//                .addAnnotatedClass(com.rohan.Students.class)
+//                .configure("hibernate.cfg.xml")
+//                .buildSessionFactory();
+//        Session session=factory.openSession();
+//        Transaction transaction=session.beginTransaction();
+//        Students s=session.find(Students.class,1);
+//        session.remove(s);
+//        transaction.commit();
+//        session.close();
+//        factory.close();
     }
 }
