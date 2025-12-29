@@ -3,8 +3,10 @@ package com.rohan;
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
+import jakarta.persistence.Table;
 
 @Entity(name = "students_list")
+//@Table(name = "students_list")
 public class Students {
     @Id
     @Column(name = "student_id")
